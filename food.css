@@ -1,0 +1,9 @@
+#tall-section {
+  background-color: gray;
+  height: 1000px; /* Forces scroll */
+  margin-bottom: 30px;
+}
+
+.navbar-nav > li > a {
+  border-bottom: 1px solid #e7e7e7; /* Optional: lines between menu items */
+}
